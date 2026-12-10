@@ -1,10 +1,15 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.16)
 
 project(libMultiRobotPlanning)
+if(POLICY CMP0167)
+  cmake_policy(SET CMP0167 OLD)
+endif()
 
 find_package(Boost 1.58 REQUIRED COMPONENTS program_options)
-find_package(PkgConfig)
-pkg_check_modules(YamlCpp yaml-cpp)
+find_package(yaml-cpp CONFIG REQUIRED)
+if(NOT TARGET yaml-cpp AND TARGET yaml-cpp::yaml-cpp)
+  add_library(yaml-cpp ALIAS yaml-cpp::yaml-cpp)
+endif()
 
 # check if Doxygen is installed
 find_package(Doxygen)
@@ -84,6 +89,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 include_directories(
   include
+  ${Boost_INCLUDE_DIRS}
 )
 
 # Examples
@@ -183,3 +189,9 @@ target_link_libraries(mapf_prioritized_sipp
   ${Boost_LIBRARIES}
   yaml-cpp
 )
+
+# Personal-project experiment: upstream algorithms remain unchanged.
+add_executable(cbs_optimized example/cbs_optimized.cpp)
+target_link_libraries(cbs_optimized ${Boost_LIBRARIES} yaml-cpp)
+add_executable(test_optimized_conflicts optimization/test_conflicts.cpp)
+target_link_libraries(test_optimized_conflicts ${Boost_LIBRARIES} yaml-cpp)

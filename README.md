@@ -2,6 +2,20 @@
 
 # libMultiRobotPlanning
 
+## 个人项目扩展：多机器人路径规划优化与仿真
+
+新增 BFS 距离启发、保持冲突选择顺序的哈希检测、预算保护、四组对照实验及离线路径动画；保留原版 CBS/A*。详细设计、来源和使用方式见 [optimization/README.md](optimization/README.md)。
+
+- 查看演示：双击 `打开演示.command`，或打开 `outputs/index.html`。
+- 编译：`bash optimization/run.sh build`
+- 验证：`bash optimization/run.sh test`
+- 复现实验：`bash optimization/run.sh benchmark --repeats 3 --timeout 2`
+- 换电脑后准备依赖：`python3 optimization/bootstrap.py`
+
+本机实测结果见 [outputs/实验结果.md](outputs/实验结果.md)。原项目的说明保留如下。
+
+---
+
 libMultiRobotPlanning is a library with search algorithms primarily for task and path planning for multi robot/agent systems.
 It is written in C++(14), highly templated for good performance, and comes with useful examples.
 
