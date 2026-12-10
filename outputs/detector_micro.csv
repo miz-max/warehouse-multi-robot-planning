@@ -1,0 +1,7 @@
+agents,horizon,detector,median_seconds,pair_checks,hash_lookups
+16,80,pairwise,2.175e-05,19440,0
+16,80,hash,1.0208e-05,0,3888
+64,80,pairwise,0.000381666,326592,0
+64,80,hash,4.6875e-05,0,15552
+256,80,pairwise,0.00582275,5287680,0
+256,80,hash,0.000250042,0,62208

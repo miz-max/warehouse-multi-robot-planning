@@ -1,0 +1,15 @@
+test_checker_rejects_collisions_and_wrong_cost (test_optimization.OptimizationTests) ... ok
+test_detector_equivalence_and_bfs (test_optimization.OptimizationTests) ... Passed: 20000 random detector comparisons, explicit conflicts, BFS detour
+ok
+test_input_errors (test_optimization.OptimizationTests) ... ok
+test_no_solution_checks (test_optimization.OptimizationTests) ... ok
+test_report_script_smoke (test_optimization.OptimizationTests) ... Passed: report initialization, playback/reset/slider, 30 scenes × 4 configurations (DOM stubs; no visual inspection)
+ok
+test_timeout_and_node_limit (test_optimization.OptimizationTests) ... ok
+test_twelve_cases_against_joint_dijkstra (test_optimization.OptimizationTests) ... ok
+test_upstream_reference_costs_and_paths (test_optimization.OptimizationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.897s
+
+OK

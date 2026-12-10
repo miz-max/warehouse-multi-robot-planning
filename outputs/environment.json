@@ -1,0 +1,17 @@
+{
+  "seed_policy": [
+    17,
+    42,
+    73
+  ],
+  "repeats": 3,
+  "timeout_seconds": 2.0,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "cpu": "arm",
+  "upstream_commit": "4c75fa20c435c440d8b6bd6dc81668ddc7296ba0",
+  "binary_sha256": "17343aafee5d785fd68d30a75e9d81fb3cb15733f261558266af8a713ac9bd53",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "timing": "C++ steady_clock; includes YAML parsing and preprocessing, excludes process startup and output-file writing",
+  "variant_order": "fixed seed shuffle per case and repetition; all variants run sequentially"
+}
