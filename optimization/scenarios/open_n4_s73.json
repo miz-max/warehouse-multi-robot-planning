@@ -1,0 +1,55 @@
+{
+  "map": {
+    "dimensions": [
+      20,
+      20
+    ],
+    "obstacles": []
+  },
+  "agents": [
+    {
+      "name": "agent0",
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        2,
+        16
+      ]
+    },
+    {
+      "name": "agent1",
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        0,
+        11
+      ]
+    },
+    {
+      "name": "agent2",
+      "start": [
+        12,
+        17
+      ],
+      "goal": [
+        6,
+        10
+      ]
+    },
+    {
+      "name": "agent3",
+      "start": [
+        12,
+        5
+      ],
+      "goal": [
+        10,
+        10
+      ]
+    }
+  ]
+}

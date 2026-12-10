@@ -1,0 +1,187 @@
+{
+  "map": {
+    "dimensions": [
+      20,
+      20
+    ],
+    "obstacles": []
+  },
+  "agents": [
+    {
+      "name": "agent0",
+      "start": [
+        13,
+        7
+      ],
+      "goal": [
+        19,
+        2
+      ]
+    },
+    {
+      "name": "agent1",
+      "start": [
+        10,
+        12
+      ],
+      "goal": [
+        10,
+        14
+      ]
+    },
+    {
+      "name": "agent2",
+      "start": [
+        7,
+        15
+      ],
+      "goal": [
+        6,
+        9
+      ]
+    },
+    {
+      "name": "agent3",
+      "start": [
+        9,
+        7
+      ],
+      "goal": [
+        12,
+        16
+      ]
+    },
+    {
+      "name": "agent4",
+      "start": [
+        7,
+        8
+      ],
+      "goal": [
+        8,
+        2
+      ]
+    },
+    {
+      "name": "agent5",
+      "start": [
+        4,
+        9
+      ],
+      "goal": [
+        16,
+        7
+      ]
+    },
+    {
+      "name": "agent6",
+      "start": [
+        19,
+        12
+      ],
+      "goal": [
+        17,
+        10
+      ]
+    },
+    {
+      "name": "agent7",
+      "start": [
+        18,
+        1
+      ],
+      "goal": [
+        18,
+        10
+      ]
+    },
+    {
+      "name": "agent8",
+      "start": [
+        18,
+        0
+      ],
+      "goal": [
+        10,
+        5
+      ]
+    },
+    {
+      "name": "agent9",
+      "start": [
+        13,
+        16
+      ],
+      "goal": [
+        3,
+        10
+      ]
+    },
+    {
+      "name": "agent10",
+      "start": [
+        16,
+        18
+      ],
+      "goal": [
+        14,
+        2
+      ]
+    },
+    {
+      "name": "agent11",
+      "start": [
+        7,
+        2
+      ],
+      "goal": [
+        1,
+        11
+      ]
+    },
+    {
+      "name": "agent12",
+      "start": [
+        2,
+        16
+      ],
+      "goal": [
+        3,
+        11
+      ]
+    },
+    {
+      "name": "agent13",
+      "start": [
+        0,
+        13
+      ],
+      "goal": [
+        5,
+        0
+      ]
+    },
+    {
+      "name": "agent14",
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        17
+      ]
+    },
+    {
+      "name": "agent15",
+      "start": [
+        9,
+        16
+      ],
+      "goal": [
+        18,
+        1
+      ]
+    }
+  ]
+}
